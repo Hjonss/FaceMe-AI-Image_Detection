@@ -8,10 +8,10 @@ HOW TO RUN THE APPS
 └── app.py
 └── ai_imageclassifier.h5
 
-open cmd
+open terminal
 "python app.py"
 
-
-open project-se folder
+open another terminal
+cd to project-se/project-se folder
 open cmd
 "npm run dev"
