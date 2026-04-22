@@ -1,5 +1,5 @@
 "# FaceMe-AI-Image_Detection" 
-
+------------------------------
 
 HOW TO RUN THE APPS
 
@@ -15,3 +15,6 @@ open another terminal
 cd to project-se/project-se folder
 open cmd
 "npm run dev"
+
+
+----------------------------
