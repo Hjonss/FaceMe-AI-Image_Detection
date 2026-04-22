@@ -12,7 +12,7 @@ CORS(app, origins=["http://localhost:5173", "http://127.0.0.1:5173"])
 # Load model
 model = load_model('ai_imageclassifier.h5')
 print("✅ Model loaded successfully!")
-
+# -----------------
 @app.route('/')
 def home():
     return jsonify({
